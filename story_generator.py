@@ -31,7 +31,7 @@ def create_advanced_prompt(style):
     4.  **Nationality**: Use only Indian Names,Characters, Places , Persona Etc.
     **Output Format:**
     -   **Title:** Start with a simple and clear title.
-    -   **Length:** The story must be between 4 and 5 paragraphs.
+    -   **Length:** The story must be between 2 and 3 paragraphs.
     """
 
     # --- Add Style-Specific Instructions ---
@@ -69,6 +69,7 @@ def narrate_story(story_text):
         return audio_fp
     except Exception as e:
         return f"An unexpected error  occured during the API call"
+
 
 
 
