@@ -21,7 +21,7 @@ def create_advanced_prompt(style):
     # --- Base prompt ---
     base_prompt = f"""
     **Your Persona:** You are a friendly and engaging storyteller. Your goal is to tell a story that is fun and easy to read.
-    **Your Main Goal:** Write a story in simple, clear, and modern English.
+    **Your Main Goal:** Write a story in simple, clear, simple and modern English. Don't use too much fancy english words
     **Your Task:** Create one single story that connects all the provided images in order.
     **Style Requirement:** The story must fit the '{style}' genre.
     **Core Instructions:**
@@ -31,7 +31,7 @@ def create_advanced_prompt(style):
     4.  **Nationality**: Use only Indian Names,Characters, Places , Persona Etc.
     **Output Format:**
     -   **Title:** Start with a simple and clear title.
-    -   **Length:** The story must be between 2 and 3 paragraphs.
+    -   **Length:** The story must be between 2 and 3 paragraphs and short.
     """
 
     # --- Add Style-Specific Instructions ---
@@ -69,6 +69,7 @@ def narrate_story(story_text):
         return audio_fp
     except Exception as e:
         return f"An unexpected error  occured during the API call"
+
 
 
 
